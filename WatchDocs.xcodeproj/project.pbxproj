@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* DocumentManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* DocumentManifest.swift */; };
+		100000000000000000000002 /* WatchDocsConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* WatchDocsConstants.swift */; };
+		100000000000000000000003 /* MiniZipArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* MiniZipArchive.swift */; };
+		100000000000000000000004 /* DocumentPackageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* DocumentPackageStore.swift */; };
+		100000000000000000000005 /* WatchDocsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* WatchDocsApp.swift */; };
+		100000000000000000000006 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* ContentView.swift */; };
+		100000000000000000000007 /* LocalDocumentRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* LocalDocumentRecord.swift */; };
+		100000000000000000000008 /* IPhoneDocumentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* IPhoneDocumentLibrary.swift */; };
+		100000000000000000000009 /* DocumentPreparationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* DocumentPreparationService.swift */; };
+		10000000000000000000000A /* PDFPageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* PDFPageRenderer.swift */; };
+		10000000000000000000000B /* DOCXTextExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* DOCXTextExtractor.swift */; };
+		10000000000000000000000C /* DOCXHTMLBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* DOCXHTMLBuilder.swift */; };
+		10000000000000000000000D /* HTMLPDFRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000D /* HTMLPDFRenderer.swift */; };
+		10000000000000000000000E /* WatchTransferService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000E /* WatchTransferService.swift */; };
+		10000000000000000000000F /* DocumentManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* DocumentManifest.swift */; };
+		100000000000000000000010 /* WatchDocsConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* WatchDocsConstants.swift */; };
+		100000000000000000000011 /* MiniZipArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* MiniZipArchive.swift */; };
+		100000000000000000000012 /* DocumentPackageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* DocumentPackageStore.swift */; };
+		100000000000000000000013 /* WatchDocsWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000F /* WatchDocsWatchApp.swift */; };
+		100000000000000000000014 /* WatchContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* WatchContentView.swift */; };
+		100000000000000000000015 /* WatchDocumentReceiver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* WatchDocumentReceiver.swift */; };
+		100000000000000000000016 /* WatchDocumentViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* WatchDocumentViewer.swift */; };
+		100000000000000000000017 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000020 /* PDFKit.framework */; };
+		100000000000000000000018 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000021 /* WebKit.framework */; };
+		100000000000000000000019 /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000022 /* WatchConnectivity.framework */; };
+		10000000000000000000001A /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000023 /* libz.tbd */; };
+		10000000000000000000001B /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000022 /* WatchConnectivity.framework */; };
+		10000000000000000000001C /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000024 /* ImageIO.framework */; };
+		10000000000000000000001D /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000023 /* libz.tbd */; };
+		10000000000000000000001E /* WatchDocs Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 200000000000000000000032 /* WatchDocs Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		10000000000000000000001F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* Assets.xcassets */; };
+		100000000000000000000020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* Assets.xcassets */; };
+		100000000000000000000021 /* WatchDocs Watch Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 200000000000000000000033 /* WatchDocs Watch Extension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		100000000000000000000022 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000035 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		300000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 400000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000000000000000000002;
+			remoteInfo = "WatchDocs Watch App";
+		};
+		300000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 400000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000000000000000000003;
+			remoteInfo = "WatchDocs Watch Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		600000000000000000000001 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				10000000000000000000001E /* WatchDocs Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		600000000000000000000002 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				100000000000000000000021 /* WatchDocs Watch Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* DocumentManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentManifest.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* WatchDocsConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDocsConstants.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* MiniZipArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniZipArchive.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* DocumentPackageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPackageStore.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* WatchDocsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDocsApp.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* LocalDocumentRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDocumentRecord.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* IPhoneDocumentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPhoneDocumentLibrary.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* DocumentPreparationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPreparationService.swift; sourceTree = "<group>"; };
+		20000000000000000000000A /* PDFPageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFPageRenderer.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* DOCXTextExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DOCXTextExtractor.swift; sourceTree = "<group>"; };
+		20000000000000000000000C /* DOCXHTMLBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DOCXHTMLBuilder.swift; sourceTree = "<group>"; };
+		20000000000000000000000D /* HTMLPDFRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLPDFRenderer.swift; sourceTree = "<group>"; };
+		20000000000000000000000E /* WatchTransferService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTransferService.swift; sourceTree = "<group>"; };
+		20000000000000000000000F /* WatchDocsWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDocsWatchApp.swift; sourceTree = "<group>"; };
+		200000000000000000000010 /* WatchContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchContentView.swift; sourceTree = "<group>"; };
+		200000000000000000000011 /* WatchDocumentReceiver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDocumentReceiver.swift; sourceTree = "<group>"; };
+		200000000000000000000012 /* WatchDocumentViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDocumentViewer.swift; sourceTree = "<group>"; };
+		200000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000020 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		200000000000000000000021 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		200000000000000000000022 /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+		200000000000000000000023 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		200000000000000000000024 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = System/Library/Frameworks/ImageIO.framework; sourceTree = SDKROOT; };
+		200000000000000000000031 /* WatchDocs.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchDocs.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000032 /* WatchDocs Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchDocs Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000033 /* WatchDocs Watch Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "WatchDocs Watch Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000034 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000035 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		700000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000017 /* PDFKit.framework in Frameworks */,
+				100000000000000000000018 /* WebKit.framework in Frameworks */,
+				100000000000000000000019 /* WatchConnectivity.framework in Frameworks */,
+				10000000000000000000001A /* libz.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		700000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000000000000000000001B /* WatchConnectivity.framework in Frameworks */,
+				10000000000000000000001C /* ImageIO.framework in Frameworks */,
+				10000000000000000000001D /* libz.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		800000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				800000000000000000000002 /* Shared */,
+				800000000000000000000003 /* iOS */,
+				800000000000000000000006 /* WatchApp */,
+				800000000000000000000009 /* WatchExtension */,
+				800000000000000000000007 /* Frameworks */,
+				800000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		800000000000000000000002 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* DocumentManifest.swift */,
+				200000000000000000000002 /* WatchDocsConstants.swift */,
+				200000000000000000000003 /* MiniZipArchive.swift */,
+				200000000000000000000004 /* DocumentPackageStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		800000000000000000000003 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000005 /* WatchDocsApp.swift */,
+				200000000000000000000006 /* ContentView.swift */,
+				200000000000000000000013 /* Assets.xcassets */,
+				200000000000000000000035 /* PrivacyInfo.xcprivacy */,
+				800000000000000000000004 /* Models */,
+				800000000000000000000005 /* Services */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		800000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000007 /* LocalDocumentRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		800000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000008 /* IPhoneDocumentLibrary.swift */,
+				200000000000000000000009 /* DocumentPreparationService.swift */,
+				20000000000000000000000A /* PDFPageRenderer.swift */,
+				20000000000000000000000B /* DOCXTextExtractor.swift */,
+				20000000000000000000000C /* DOCXHTMLBuilder.swift */,
+				20000000000000000000000D /* HTMLPDFRenderer.swift */,
+				20000000000000000000000E /* WatchTransferService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		800000000000000000000006 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000F /* WatchDocsWatchApp.swift */,
+				200000000000000000000010 /* WatchContentView.swift */,
+				200000000000000000000011 /* WatchDocumentReceiver.swift */,
+				200000000000000000000012 /* WatchDocumentViewer.swift */,
+				200000000000000000000014 /* Assets.xcassets */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		800000000000000000000007 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000020 /* PDFKit.framework */,
+				200000000000000000000021 /* WebKit.framework */,
+				200000000000000000000022 /* WatchConnectivity.framework */,
+				200000000000000000000024 /* ImageIO.framework */,
+				200000000000000000000023 /* libz.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		800000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000031 /* WatchDocs.app */,
+				200000000000000000000032 /* WatchDocs Watch App.app */,
+				200000000000000000000033 /* WatchDocs Watch Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		800000000000000000000009 /* WatchExtension */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000034 /* Info.plist */,
+			);
+			path = WatchExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* WatchDocs */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000002 /* Build configuration list for PBXNativeTarget "WatchDocs" */;
+			buildPhases = (
+				A00000000000000000000001 /* Sources */,
+				D00000000000000000000001 /* Resources */,
+				700000000000000000000001 /* Frameworks */,
+				600000000000000000000001 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B00000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = WatchDocs;
+			productName = WatchDocs;
+			productReference = 200000000000000000000031 /* WatchDocs.app */;
+			productType = "com.apple.product-type.application";
+		};
+		500000000000000000000002 /* WatchDocs Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000005 /* Build configuration list for PBXNativeTarget "WatchDocs Watch App" */;
+			buildPhases = (
+				D00000000000000000000002 /* Resources */,
+				600000000000000000000002 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B00000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = "WatchDocs Watch App";
+			productName = "WatchDocs Watch App";
+			productReference = 200000000000000000000032 /* WatchDocs Watch App.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		500000000000000000000003 /* WatchDocs Watch Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000006 /* Build configuration list for PBXNativeTarget "WatchDocs Watch Extension" */;
+			buildPhases = (
+				A00000000000000000000002 /* Sources */,
+				700000000000000000000002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WatchDocs Watch Extension";
+			productName = "WatchDocs Watch Extension";
+			productReference = 200000000000000000000033 /* WatchDocs Watch Extension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		400000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					500000000000000000000001 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					500000000000000000000002 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					500000000000000000000003 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 900000000000000000000001 /* Build configuration list for PBXProject "WatchDocs" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 800000000000000000000001;
+			productRefGroup = 800000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* WatchDocs */,
+				500000000000000000000002 /* WatchDocs Watch App */,
+				500000000000000000000003 /* WatchDocs Watch Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D00000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000000000000000000001F /* Assets.xcassets in Resources */,
+				100000000000000000000022 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* DocumentManifest.swift in Sources */,
+				100000000000000000000002 /* WatchDocsConstants.swift in Sources */,
+				100000000000000000000003 /* MiniZipArchive.swift in Sources */,
+				100000000000000000000004 /* DocumentPackageStore.swift in Sources */,
+				100000000000000000000005 /* WatchDocsApp.swift in Sources */,
+				100000000000000000000006 /* ContentView.swift in Sources */,
+				100000000000000000000007 /* LocalDocumentRecord.swift in Sources */,
+				100000000000000000000008 /* IPhoneDocumentLibrary.swift in Sources */,
+				100000000000000000000009 /* DocumentPreparationService.swift in Sources */,
+				10000000000000000000000A /* PDFPageRenderer.swift in Sources */,
+				10000000000000000000000B /* DOCXTextExtractor.swift in Sources */,
+				10000000000000000000000C /* DOCXHTMLBuilder.swift in Sources */,
+				10000000000000000000000D /* HTMLPDFRenderer.swift in Sources */,
+				10000000000000000000000E /* WatchTransferService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10000000000000000000000F /* DocumentManifest.swift in Sources */,
+				100000000000000000000010 /* WatchDocsConstants.swift in Sources */,
+				100000000000000000000011 /* MiniZipArchive.swift in Sources */,
+				100000000000000000000012 /* DocumentPackageStore.swift in Sources */,
+				100000000000000000000013 /* WatchDocsWatchApp.swift in Sources */,
+				100000000000000000000014 /* WatchContentView.swift in Sources */,
+				100000000000000000000015 /* WatchDocumentReceiver.swift in Sources */,
+				100000000000000000000016 /* WatchDocumentViewer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B00000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 500000000000000000000002 /* WatchDocs Watch App */;
+			targetProxy = 300000000000000000000001 /* PBXContainerItemProxy */;
+		};
+		B00000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 500000000000000000000003 /* WatchDocs Watch Extension */;
+			targetProxy = 300000000000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		C00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ENABLE_ON_DEMAND_RESOURCES = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs;
+				PRODUCT_NAME = WatchDocs;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ENABLE_ON_DEMAND_RESOURCES = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs;
+				PRODUCT_NAME = WatchDocs;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ENABLE_ON_DEMAND_RESOURCES = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchDocs;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs.watchkitapp;
+				PRODUCT_NAME = "WatchDocs Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		C00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ENABLE_ON_DEMAND_RESOURCES = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchDocs;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs.watchkitapp;
+				PRODUCT_NAME = "WatchDocs Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		C00000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "WatchDocs Watch Extension";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		C00000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = QKB62A75Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nordhusky.WatchDocs.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "WatchDocs Watch Extension";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		900000000000000000000001 /* Build configuration list for PBXProject "WatchDocs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000001 /* Debug */,
+				C00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000002 /* Build configuration list for PBXNativeTarget "WatchDocs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000003 /* Debug */,
+				C00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000005 /* Build configuration list for PBXNativeTarget "WatchDocs Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000005 /* Debug */,
+				C00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000006 /* Build configuration list for PBXNativeTarget "WatchDocs Watch Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000007 /* Debug */,
+				C00000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 400000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,21 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.moved-aside
+*.xcresult
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Keep local signing material out of the repository.
+*.mobileprovision
+*.p12
+*.cer
+
+# Generated document packages and local test files.
+*.watchdoc.zip
+*.pdf
+*.docx
